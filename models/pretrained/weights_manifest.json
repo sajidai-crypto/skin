@@ -1,0 +1,38 @@
+{
+  "resnet50": {
+    "torchvision_weights": "ResNet50_Weights.IMAGENET1K_V2",
+    "url": "https://download.pytorch.org/models/resnet50-11ad3fa6.pth",
+    "sha256": "31ff21e78250b607282c29de8caabc73fec030e3a5bdf55d64b74eb09a519582",
+    "num_params": 25557032,
+    "imagenet_acc@1": 80.858,
+    "gflops_torchvision": 4.089,
+    "recipe": "https://github.com/pytorch/vision/issues/3995#issuecomment-1013906621"
+  },
+  "densenet121": {
+    "torchvision_weights": "DenseNet121_Weights.IMAGENET1K_V1",
+    "url": "https://download.pytorch.org/models/densenet121-a639ec97.pth",
+    "sha256": "2fa196fd21f958666d9a44f91f9cd34aa8dbd88191bfa590b27a02fa36c5e01b",
+    "num_params": 7978856,
+    "imagenet_acc@1": 74.434,
+    "gflops_torchvision": 2.834,
+    "recipe": "https://github.com/pytorch/vision/pull/116"
+  },
+  "efficientnet_b0": {
+    "torchvision_weights": "EfficientNet_B0_Weights.IMAGENET1K_V1",
+    "url": "https://download.pytorch.org/models/efficientnet_b0_rwightman-7f5810bc.pth",
+    "sha256": "c4eb7deb9c21c549c76a52f3a0708087ddb72907418d8afc8288329f36993cf6",
+    "num_params": 5288548,
+    "imagenet_acc@1": 77.692,
+    "gflops_torchvision": 0.386,
+    "recipe": "https://github.com/pytorch/vision/tree/main/references/classification#efficientnet-v1"
+  },
+  "vit_b_16": {
+    "torchvision_weights": "ViT_B_16_Weights.IMAGENET1K_V1",
+    "url": "https://download.pytorch.org/models/vit_b_16-c867db91.pth",
+    "sha256": "1e7b65cf88131d8fb555b1b64992efc1f6edfc7e9881960bcbc2e0960ce3a3a4",
+    "num_params": 86567656,
+    "imagenet_acc@1": 81.072,
+    "gflops_torchvision": 17.564,
+    "recipe": "https://github.com/pytorch/vision/tree/main/references/classification#vit_b_16"
+  }
+}

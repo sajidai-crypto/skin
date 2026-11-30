@@ -1,0 +1,22 @@
+# ESPACE — dépendances d'exécution (Python 3.11, Windows 10/11)
+# Versions figées après installation et vérification réelles (Phase B, 27/11/2026).
+# Environnement complet testé (dépendances transitives incluses) : requirements-lock.txt
+
+# Interface
+streamlit==1.67.0
+streamlit-drawable-canvas==0.13.0       # correction manuelle : dessin (MIT)
+streamlit-image-coordinates==0.4.1      # correction manuelle : clic sur image (MIT)
+
+# Traitement d'image et calcul scientifique
+opencv-python-headless==5.1.0.95
+numpy==2.4.6
+scipy==1.17.1
+scikit-image==0.26.0
+scikit-learn==1.9.1                     # classification traditionnelle (SVM, forêts, k-NN)
+pillow==13.0.0
+
+# Visualisation, données, validation, exports
+matplotlib==3.11.2
+pandas==3.1.1
+pydantic==2.14.4
+fpdf2==2.9.0

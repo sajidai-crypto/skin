@@ -1,0 +1,10 @@
+# ESPACE — dépendances de la comparaison de backbones (amendement 08)
+# GPU NVIDIA (pilote ≥ 580, CUDA 13.0). Installation (depuis psoriasis_surface_app) :
+#   .venv\Scripts\python.exe -m pip install -r requirements-deep.txt
+# Sans GPU NVIDIA : remplacer « cu130 » par « cpu » dans l'URL ci-dessous
+# (et retirer le suffixe « +cu130 » des versions).
+--extra-index-url https://download.pytorch.org/whl/cu130
+
+-r requirements.txt
+torch==2.14.1+cu130
+torchvision==0.29.1+cu130
