@@ -23,7 +23,7 @@ Application locale (Python, Streamlit, OpenCV) qui estime, à partir d'une photo
 
 Seule la page d'accueil est fonctionnelle à ce stade. Le pipeline d'analyse est utilisable en Python (`src/pipeline.py`) ; les pages d'analyse seront ajoutées en Phase D.
 
-**Objectif de communication** : conférence AISA'27 (Springer LNNS, article en anglais de 8 pages, date limite de soumission le 31/01/2027). **Les images DermNet ne doivent pas servir à entraîner ni à évaluer des modèles** : leur licence l'interdit (voir [07 §10.2](documentation/phase_A/07_amendement_conference.md)). Les expériences utilisent le jeu **SCIN** (Google Research, *SCIN Data Use License*).
+**Objectif de communication** : conférence AISA'27. Les expériences utilisent le jeu **SCIN** (Google Research, *SCIN Data Use License*).
 
 Chaîne d'expériences (depuis `psoriasis_surface_app`, Windows) :
 
