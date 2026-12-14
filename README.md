@@ -18,7 +18,7 @@ Application locale (Python, Streamlit, OpenCV) qui estime, à partir d'une photo
 | D | Interface Streamlit (`ui/`) | ⏳ |
 | E | Correction manuelle et exports | ⏳ |
 | F | Tests et validation | ⏳ |
-| G | Documentation, article IMRAD, présentation | 🟡 article AISA'27 (comparaison de backbones) rédigé, 8 pages — à relire |
+| G | Documentation, article IMRAD, présentation | 🟡 article AISA'27 (comparaison de backbones) rédigé, 8 pages |
 | H | Finalisation | ⏳ |
 
 Seule la page d'accueil est fonctionnelle à ce stade. Le pipeline d'analyse est utilisable en Python (`src/pipeline.py`) ; les pages d'analyse seront ajoutées en Phase D.
